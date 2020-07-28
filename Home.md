@@ -1,1 +1,12 @@
-A nifH dada2 formatted database
+## nifH database
+
+This repository contains a nifH database in XML format and fasta files that are formatted for use with dada2. 
+
+The database was made starting with the June 2017 ARB nifH database from the Zehr Lab (Heller 2014), which was then reformatted, modified, and updated. To match the requirements of the dada2 pipeline, taxonomy was standardized to include only the following ranks: Domain; Phylum; Class; Order; Family; Genus. The XML file used to generate the dada2 formatted fasta file is included in this repository and contains the updated taxonomy. 
+
+
+#### References
+
+Heller, P., Tripp, H. J., Turk-Kubo, K., & Zehr, J. P. (2014). ARBitrator: A software pipeline for on-demand retrieval of auto-curated nifH sequences from GenBank. Bioinformatics, btu417.
+
+ARB nifH database: https://wwwzehr.pmc.ucsc.edu/nifH_Database_Public/
