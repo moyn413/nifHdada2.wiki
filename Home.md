@@ -1,4 +1,4 @@
-## nifH database
+## dada2 nifH database
 
 This repository contains a nifH database in XML format and fasta files that are formatted for use with dada2. The nifH gene encodes the dinitrogenase reductase subunit of the nitrogenase enzyme, and is commonly used to study nitrogen fixation.
 
